@@ -1,7 +1,7 @@
 ---
 slug: "f011"
 type: implementation
-authors: Steve Bate <svc-fep@stevebate.net>
+authors: Steve Bate <fep@stevebate.net>
 status: DRAFT
 discussionsTo: https://github.com/steve-bate/fep-f011-search-query-syntax/issues
 ---
